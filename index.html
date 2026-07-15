@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sales Mastery — Guarantee Your First Sales Job in 21 Days</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background canvas for starfield -->
+<canvas id="stars"></canvas>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark">⚡</span> Sales Mastery
+    </a>
+    <nav class="main-nav">
+      <a href="#testimonials">Testimonials</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faqs">FAQs</a>
+    </nav>
+    <a href="#pricing" class="btn btn-dark">Enroll Now <span class="arrow">→</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <span class="badge reveal">⚡ Limited Seats</span>
+    <h1 class="reveal delay-1">Guarantee your first sales job and <span class="accent">start earning</span> hard earned cash in <span class="accent">21 days.</span></h1>
+    <p class="hero-sub reveal delay-2">Discover Elite Sales Strategies, Transform Your Mindset, and Make Every Moment Count in Your Path to Sales Mastery!</p>
+
+    <div class="stats-row reveal delay-3">
+      <div class="stat"><strong data-count="200">0</strong><span>Active users</span></div>
+      <div class="stat"><strong data-count="10000" data-prefix="$">0</strong><span>Avg. profit p/m per client</span></div>
+      <div class="stat"><strong data-count="1200000" data-prefix="$">0</strong><span>Total capital</span></div>
+    </div>
+
+    <div class="hero-cta reveal delay-4">
+      <a href="#pricing" class="btn btn-primary">Join the Challenge Now <span class="arrow">→</span></a>
+      <button class="btn btn-ghost" id="watchDemoBtn"><span class="play-dot">▶</span> Watch Demo</button>
+    </div>
+
+    <div class="hero-media reveal delay-5">
+      <div class="video-frame" id="heroVideo">
+        <div class="video-noise"></div>
+        <button class="play-btn" aria-label="Play video">▶</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPROACH / FEATURES ============ -->
+<section class="approach">
+  <div class="container approach-grid">
+    <div class="approach-copy reveal">
+      <h2>Revolutionise Your Approach to Cold Calling and Get Closer to Your <span class="accent">Dream Career</span> and Financial Freedom!</h2>
+      <p>Embark on a transformative 21 day journey and discover the secrets to effective communication.</p>
+      <a href="#pricing" class="btn btn-primary">Book a Free Call <span class="arrow">→</span></a>
+    </div>
+    <div class="avatar-cluster reveal delay-1" aria-hidden="true">
+      <span class="avatar a1">🥰</span>
+      <span class="avatar a2">🧔</span>
+      <span class="avatar a3">👴</span>
+      <span class="avatar a4">👩‍🦰</span>
+      <span class="avatar a5">😎</span>
+      <span class="avatar a6">🧑🏾</span>
+    </div>
+  </div>
+
+  <div class="container feature-cards">
+    <div class="feature-card reveal">
+      <div class="icon">🪪</div>
+      <h3>Exclusive Access to Elite Training by Rebien Ghazali</h3>
+      <p>Immerse yourself in top-notch training curated by Rebien Ghazali, the Sales King himself. Gain insights, techniques, and proven strategies that guarantee success in the competitive world of sales.</p>
+    </div>
+    <div class="feature-card reveal delay-1">
+      <div class="icon">📈</div>
+      <h3>Secure your future with a guaranteed, High-income sales job.</h3>
+      <p>Upon course completion, land a high-paying sales job at a prestigious Dutch agency. We don't just train, we ensure your success by providing real job opportunities in your desired field.</p>
+    </div>
+    <div class="feature-card reveal delay-2">
+      <div class="icon">🧑‍🤝‍🧑</div>
+      <h3>Stay Motivated and Connected through our Community.</h3>
+      <p>Foster a sense of community. Join forces with like-minded individuals, share experiences, and receive ongoing support to guarantee your success.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SUCCESS STORIES ============ -->
+<section class="stories" id="testimonials">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2><span class="accent">Success Stories</span> that Speak Volumes</h2>
+      <p>Hear from Participants who Transformed their Sales Careers with Sales Mastery</p>
+    </div>
+
+    <div class="stories-carousel reveal delay-1">
+      <button class="carousel-arrow prev" aria-label="Previous">←</button>
+      <div class="stories-track" id="storiesTrack">
+        <div class="story-card"><div class="story-thumb thumb-1"><button class="play-btn small">▶</button></div><p>Amir — Appointment Setter</p></div>
+        <div class="story-card"><div class="story-thumb thumb-2"><button class="play-btn small">▶</button></div><p>Luuk — Closer</p></div>
+        <div class="story-card"><div class="story-thumb thumb-3"><button class="play-btn small">▶</button></div><p>Noah — Closer</p></div>
+        <div class="story-card"><div class="story-thumb thumb-1"><button class="play-btn small">▶</button></div><p>Karim — Lead</p></div>
+      </div>
+      <button class="carousel-arrow next" aria-label="Next">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY TIMELINE ============ -->
+<section class="journey">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2>Your Journey to <span class="accent">Sales Mastery</span> Unveiled</h2>
+      <p>Embark on this comprehensive 21-day journey, where each day is strategically crafted to elevate your sales skills, from mindset transformation to mastering the art of closing and beyond. Your path to sales mastery starts here.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-line" aria-hidden="true"></div>
+
+      <div class="timeline-row row-media-left reveal">
+        <div class="timeline-media"><div class="media-card"><span class="media-label">Transform Your Sales<br>Game in Just 21 Days</span></div></div>
+        <div class="timeline-node"></div>
+        <div class="timeline-copy">
+          <span class="day-tag">Day 1-4</span>
+          <h3>Mindset Shift</h3>
+          <p>Forge a winning mindset to set the stage for success in the world of sales.</p>
+        </div>
+      </div>
+
+      <div class="timeline-row row-media-right reveal delay-1">
+        <div class="timeline-copy">
+          <span class="day-tag">Day 5-8</span>
+          <h3>Understanding Human Psychology</h3>
+          <p>Dive deep into the psychology of your audience, mastering the art of persuasion.</p>
+        </div>
+        <div class="timeline-node"></div>
+        <div class="timeline-media"><div class="media-card icon-card">📝</div></div>
+      </div>
+
+      <div class="timeline-row row-media-right reveal delay-2">
+        <div class="timeline-copy">
+          <span class="day-tag">Day 9-10</span>
+          <h3>Capturing Attention and Building Authority</h3>
+          <p>Learn to grab attention instantly and establish yourself as an authoritative figure in sales.</p>
+        </div>
+        <div class="timeline-node"></div>
+        <div class="timeline-media"><div class="media-card presenter-card"><button class="play-btn small">▶</button></div></div>
+      </div>
+
+      <div class="timeline-row row-media-right reveal delay-3">
+        <div class="timeline-copy">
+          <span class="day-tag">Day 11</span>
+          <h3>Mastering Cold Approaching</h3>
+          <p>Unlock the secrets to confidently approach potential clients and initiate meaningful conversations.</p>
+        </div>
+        <div class="timeline-node"></div>
+        <div class="timeline-media"><div class="media-card presenter-card"><button class="play-btn small">▶</button></div></div>
+      </div>
+
+      <div class="timeline-row row-media-right reveal delay-4">
+        <div class="timeline-copy">
+          <span class="day-tag">Day 12-15</span>
+          <h3>Uncovering Interest, Needs, and Pain Points</h3>
+          <p>Explore techniques to identify and address the unique interests, needs, and pain points of your prospects.</p>
+        </div>
+        <div class="timeline-node"></div>
+        <div class="timeline-media"><div class="media-card presenter-card"><button class="play-btn small">▶</button></div></div>
+      </div>
+
+      <div class="timeline-row row-media-right reveal delay-1">
+        <div class="timeline-copy">
+          <span class="day-tag">Day 16-17</span>
+          <h3>Being the Solution to Their Problem</h3>
+          <p>Craft compelling solutions that resonate with your audience's desires and aspirations.</p>
+        </div>
+        <div class="timeline-node"></div>
+        <div class="timeline-media"><div class="media-card presenter-card"><button class="play-btn small">▶</button></div></div>
+      </div>
+
+      <div class="timeline-row row-media-right reveal delay-2">
+        <div class="timeline-copy">
+          <span class="day-tag">Day 18-19</span>
+          <h3>The Art of Closing</h3>
+          <p>Master the fine art of closing deals with confidence and finesse.</p>
+        </div>
+        <div class="timeline-node"></div>
+        <div class="timeline-media"><div class="media-card presenter-card"><button class="play-btn small">▶</button></div></div>
+      </div>
+
+      <div class="timeline-row row-media-right reveal delay-3">
+        <div class="timeline-copy">
+          <span class="day-tag">Day 20-21</span>
+          <h3>Prospect Detailing and Follow-Up</h3>
+          <p>Perfect the process of documenting prospects and following up to seal every deal.</p>
+        </div>
+        <div class="timeline-node"></div>
+        <div class="timeline-media"><div class="media-card presenter-card"><button class="play-btn small">▶</button></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENTOR ============ -->
+<section class="mentor">
+  <div class="container mentor-grid">
+    <div class="mentor-copy reveal">
+      <h2>Meet <span class="accent">Rebien Ghazali</span> 👋</h2>
+      <p class="eyebrow">Discover the Sales King Behind Sales Mastery</p>
+      <p>Rebien Ghazali, often hailed as the "Sales King," is a renowned figure in the world of sales and entrepreneurship. With a proven track record of success and an unparalleled passion for empowering others, Rebien is the driving force behind Sales Mastery.</p>
+      <p>Rebien's commitment to your success goes beyond the 21-day challenge. As your mentor, he will personally guide you through the intricacies of sales, providing mentorship, inspiration, and a roadmap to help you excel in your career.</p>
+      <div class="known-from">
+        <span class="label">Bekend van:</span>
+        <div class="logo-row">
+          <span class="brand-logo">VICE</span>
+          <span class="brand-logo">AD</span>
+          <span class="brand-logo">FunX</span>
+          <span class="brand-logo">Videoland</span>
+        </div>
+      </div>
+    </div>
+    <div class="mentor-photo reveal delay-1">
+      <div class="photo-placeholder">🧔📞</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="pricing" id="pricing">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2><span class="accent">Tailored Packages</span> to Elevate Your Sales Journey</h2>
+      <p>Explore Exclusive Sales Mastery Packages for Every Aspiring Sales Professional</p>
+    </div>
+
+    <div class="pricing-card reveal delay-1">
+      <span class="plan-name">Elite</span>
+      <div class="price-row">
+        <span class="currency">€</span><span class="price">500</span><span class="old-price">€999</span>
+      </div>
+      <p class="price-note">One-time, 50% off</p>
+      <a href="#" class="btn btn-primary full">Apply to Join <span class="arrow">→</span></a>
+      <ul class="plan-features">
+        <li>21-Day Challenge Access</li>
+        <li>Elite Training by Rebien Ghazali</li>
+        <li>Free Call to Join</li>
+        <li>Community Support</li>
+        <li>Bonus: 1-on-1 Coaching Session</li>
+        <li>Enhanced Job Placement Opportunities</li>
+        <li>Commission Tracking Features</li>
+        <li>Airtable CRM System Integration</li>
+        <li>30-Day Post-Challenge Mentorship</li>
+        <li>VIP Networking Opportunities</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WINNERS CIRCLE ============ -->
+<section class="winners">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2><span class="accent">Join</span> the Winners' Circle</h2>
+      <p>Guarantee your first sales job and revel in the victory of earning within just 21 days.</p>
+    </div>
+
+    <div class="chat-wall reveal delay-1">
+      <div class="chat-card">
+        <div class="chat-bubble in"><strong>Karim The Dream · Lead</strong><p>I've got a small win to share as well btw</p></div>
+        <div class="chat-bubble in"><p>I managed to generate 100k in revenue in my first 2 months as an appointment setter 🔥🔥</p></div>
+        <div class="chat-bubble in"><p>No prior experience 😄</p></div>
+        <div class="chat-bubble in"><strong>Celeste</strong><p>This is what you call a "small win"? Omg Karim!! What a big win for you then? 😂</p></div>
+        <div class="chat-bubble out">You're a freak 😂😂😂</div>
+      </div>
+      <div class="chat-card">
+        <div class="chat-bubble in"><strong>Nabil · Closer</strong><p>Came in this group to drop bombs so here is the first one</p></div>
+        <div class="chat-bubble in"><p>Went from merely 2-3k a month to hitting 600-900 days</p></div>
+        <div class="chat-bubble out">NOAH A BEASSTTT</div>
+      </div>
+      <div class="chat-card">
+        <div class="chat-bubble in"><strong>Herbert · DSN</strong><p>Today I closed my first deal €1000. Thanks to @Rebien 🙏</p></div>
+        <div class="chat-bubble in"><strong>Chris</strong><p>de gesprekken zijn met mensen die geïnteresseerd zijn in het product, duren en per dag, een uurtje en als jij ze closed krijg je 10% van het gecloseде product</p></div>
+        <div class="chat-bubble in"><strong>Elmi · DSN</strong><p>keep remaking the exercises and force yourself to make like 50 a day</p></div>
+      </div>
+    </div>
+
+    <div class="join-cta reveal delay-2">
+      <a href="#pricing" class="btn btn-primary">Join the Challenge Now <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faqs">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2>Frequently Asked <span class="accent">Questions</span></h2>
+      <p>Discover In-Depth Answers to Your Queries About Sales Mastery</p>
+    </div>
+
+    <div class="faq-list reveal delay-1">
+      <div class="faq-item">
+        <button class="faq-q">What makes Sales Mastery different from other sales courses? <span class="icon">⚡</span></button>
+        <div class="faq-a"><p>Sales Mastery combines elite live training from Rebien Ghazali with a guaranteed job placement track, not just theory. You leave with a role, not a certificate.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How does the 21-day challenge work? <span class="icon">⚡</span></button>
+        <div class="faq-a"><p>Each day builds on the last — from mindset and psychology, through cold approaching and objection handling, to closing and follow-up — with daily video lessons and live support.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Is there a guarantee for job placement? <span class="icon">⚡</span></button>
+        <div class="faq-a"><p>Yes. Upon successfully completing the challenge, we connect you directly with our partnered Dutch sales agencies for real interviews and offers.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What if I have no prior sales experience? <span class="icon">⚡</span></button>
+        <div class="faq-a"><p>Sales Mastery is built for beginners. The first days are dedicated entirely to mindset and fundamentals before you touch a single cold call.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Can I join Sales Mastery if I'm not located in the Netherlands? <span class="icon">⚡</span></button>
+        <div class="faq-a"><p>Absolutely — the training and community are fully remote. Guaranteed job placement is currently focused on Dutch agencies, so relocation flexibility helps.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA / FOOTER ============ -->
+<footer class="final-cta">
+  <div class="container">
+    <div class="chat-prompt reveal">
+      <span>How do I get started with Sales Mastery?</span>
+      <button aria-label="Ask">⚡</button>
+    </div>
+
+    <div class="cta-box reveal delay-1">
+      <div class="cta-logo">⚡ Sales Mastery</div>
+      <h2>Sign up for 21 days Sales Challenge!</h2>
+      <p>Revolutionise Your Approach to Cold Calling and Unlock Your Sales Potential</p>
+      <a href="#pricing" class="btn btn-dark">Enroll Now <span class="arrow">→</span></a>
+
+      <div class="footer-grid">
+        <div class="footer-links">
+          <h4>Sales Mastery</h4>
+          <a href="#">Features</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#">How To Participate?</a>
+          <a href="#pricing">Our Packages</a>
+          <a href="#faqs">FAQ</a>
+        </div>
+        <div class="footer-signup">
+          <form id="signupForm">
+            <input type="email" placeholder="Lorem@e-mail.com" required>
+            <button type="submit">Sign Up Now</button>
+          </form>
+          <div class="footer-brand">⚡ Sales Mastery</div>
+          <p>xyz@gmail.com</p>
+          <div class="social-row">
+            <a href="#" aria-label="Telegram">✈️</a>
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div><a href="#">Terms &amp; Conditions</a><a href="#">Privacy Policy</a></div>
+        <div>2026 Sales Mastery. All Right Reserved</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="video-modal" id="videoModal">
+  <div class="video-modal-inner">
+    <button class="video-modal-close" id="closeModal">✕</button>
+    <div class="video-modal-body">Demo video placeholder — plug your video embed here.</div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
